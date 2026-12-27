@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chittem Aravind Kumar - Portfolio</title>
+    <title>Chittem Aravind Kumar | Cybersecurity Portfolio</title>
+    <meta name="description" content="Cybersecurity Analyst focused on EDR, threat intelligence, incident response, GRC, vulnerability assessment, and organizational security design.">
     
     <!-- Font Awesome for Contact & Project Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -274,6 +275,73 @@
             background: rgba(57, 255, 20, 0.05);
         }
 
+
+        /* --- Compact, understated project cards --- */
+        #projects .grid-2 {
+            gap: 1.1rem;
+        }
+
+        #projects .card {
+            padding: 1.35rem;
+            background: rgba(22, 22, 22, 0.72);
+            border-color: rgba(255, 255, 255, 0.08);
+            box-shadow: none;
+        }
+
+        #projects .card:hover {
+            transform: translateY(-3px);
+            border-color: rgba(57, 255, 20, 0.18);
+            box-shadow: 0 5px 16px rgba(0, 0, 0, 0.22);
+        }
+
+        #projects .card::before {
+            display: none;
+        }
+
+        #projects .card h3 {
+            color: var(--text-main);
+            font-size: 1.08rem;
+            margin-bottom: 0.45rem;
+        }
+
+        #projects .card p {
+            color: var(--text-muted);
+            font-size: 0.92rem;
+            line-height: 1.55;
+        }
+
+        #projects .tag-container {
+            margin-top: 0.8rem;
+            gap: 0.45rem;
+        }
+
+        #projects .tag {
+            padding: 3px 8px;
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            background: rgba(255, 255, 255, 0.025);
+            border-color: rgba(255, 255, 255, 0.10);
+        }
+
+        #projects .tag:hover {
+            color: var(--accent);
+            border-color: rgba(57, 255, 20, 0.25);
+            background: rgba(57, 255, 20, 0.04);
+        }
+
+        #projects .project-link {
+            align-self: flex-start;
+            margin-top: 1rem;
+            padding: 6px 10px;
+            font-size: 0.82rem;
+            color: var(--text-muted);
+            border-color: rgba(255, 255, 255, 0.10);
+        }
+
+        #projects .project-link:hover {
+            color: var(--accent);
+        }
+
         ul.dashed {
             list-style-type: none;
         }
@@ -342,7 +410,10 @@
             .hero { flex-direction: column-reverse; text-align: center; justify-content: center; padding-top: 100px; }
             .grid-2 { grid-template-columns: 1fr; }
             header { flex-direction: column; gap: 1rem; padding: 1rem; }
-            .stats { justify-content: center; }
+            nav ul { gap: 1rem; flex-wrap: wrap; justify-content: center; }
+            nav ul li a { font-size: 0.8rem; }
+            .stats { justify-content: center; flex-wrap: wrap; }
+            .hero h1 { font-size: 2.5rem; }
             .typewriter-text { margin: 0 auto; }
         }
     </style>
@@ -359,6 +430,7 @@
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
@@ -368,12 +440,20 @@
         <div class="hero-content">
             <div class="typewriter-text">~$ whoami</div>
             <h1>Chittem Aravind Kumar</h1>
-            <h2 style="border: none; padding: 0; margin-bottom: 1rem; color: var(--accent); font-size: 1.5rem;">Cybersecurity Intern at Signzy</h2>
-            <p class="subtitle">I am a Computer Science graduate specializing in Information Security from Vellore Institute of Technology (VIT). Currently, I am beginning my professional career as a Cybersecurity Intern at Signzy Technologies in Bangalore, eager to solve real-world challenges.</p>
+            <h2 style="border: none; padding: 0; margin-bottom: 1rem; color: var(--accent); font-size: 1.5rem;">Cybersecurity Analyst Intern | Signzy</h2>
+            <p class="subtitle">I work across defensive security operations, with hands-on responsibility in Endpoint Detection &amp; Response (EDR) and digital risk monitoring. My focus includes EDR operations, threat intelligence, incident validation and response, GRC and audit readiness, vulnerability assessment, and understanding how security can be designed into organizational systems.</p>
+            <div class="tag-container" style="margin-top: 0; margin-bottom: 1.5rem;">
+                <span class="tag">EDR &amp; SOC Operations</span>
+                <span class="tag">Threat Intelligence</span>
+                <span class="tag">Incident Response</span>
+                <span class="tag">GRC &amp; Compliance</span>
+                <span class="tag">VAPT</span>
+                <span class="tag">Security Design</span>
+            </div>
             
             <div class="stats">
                 <div class="stat-item">
-                    <strong>CGPA:</strong> 8.30
+                    <strong>Company:</strong> Signzy
                 </div>
                 <div class="stat-item">
                     <strong>Location:</strong> Bangalore, KA
@@ -389,9 +469,9 @@
     <section id="about" class="reveal">
         <h2>About Me</h2>
         <div class="card">
-            <p style="margin-bottom: 1rem;">I am a Computer Science graduate specializing in Information Security from Vellore Institute of Technology (VIT). I recently started my career as a Cybersecurity Intern at Signzy Technologies, building upon my hands-on experience in vulnerability assessment, secure software development, and product-focused problem solving.</p>
-            <p style="margin-bottom: 1rem;">Beyond technical expertise, I believe in taking initiative, owning responsibilities, and seeing tasks through to completion. I enjoy working in fast-paced environments, remain calm under pressure, and adapt quickly to new challenges. I value collaboration, communicate effectively with teammates, and actively contribute wherever needed, making me a dependable and proactive team player.</p>
-            <p>I also enjoy analyzing products and systems from both technical and user perspectives—understanding workflows, identifying security and usability issues, and delivering practical, data-driven improvements. Passionate about continuous learning, I am eager to create meaningful impact in the tech industry.</p>
+            <p style="margin-bottom: 1rem;">I am a Computer Science graduate from Vellore Institute of Technology (VIT), with a B.Tech in Computer Science and Engineering and a specialization in Information Security. I currently work as a Cybersecurity Analyst Intern at Signzy, contributing to day-to-day security operations and control activities.</p>
+            <p style="margin-bottom: 1rem;">My current work is centered on EDR administration and monitoring, digital risk protection, threat intelligence, incident validation and escalation, and GRC activities such as audit evidence collection and compliance checklists. I also contribute to VAPT retesting. My broader interests are GRC, EDR, and security design within organizations.</p>
+            <p>I enjoy investigating security signals, validating findings, documenting risk, and working with teams to drive issues toward resolution. My broader interests are GRC, EDR, and security design within organizations.</p>
         </div>
     </section>
 
@@ -400,12 +480,24 @@
         
         <!-- NEW EXPERIENCE: SIGNZY -->
         <div class="card" style="margin-bottom: 2rem;">
-            <h3>Cybersecurity Intern</h3>
+            <h3>Cybersecurity Analyst Intern</h3>
             <p style="color: var(--text-muted); margin-bottom: 1.5rem;"><strong>Signzy Technologies</strong> | Aug 2026 – Present | Bangalore, Karnataka</p>
             <ul class="dashed">
-                <li>Collaborating with the security team to monitor systems and participate in proactive threat detection.</li>
-                <li>Assisting in vulnerability assessments, security operations, and the implementation of secure best practices.</li>
+                <li><strong>EDR operations:</strong> Own day-to-day SentinelOne administration and workflows, including alert monitoring, investigation, threat validation, response coordination, escalation, and ticket closure.</li>
+                <li><strong>Digital Risk Protection &amp; Threat Intelligence:</strong> Handle CloudSEK monitoring and incident validation end-to-end; assess reported external threats, validate findings, and escalate actionable incidents.</li>
+                <li><strong>Incident Response:</strong> Investigate security alerts, review available telemetry and indicators of compromise (IOCs), document findings, and coordinate remediation with relevant teams.</li>
+                <li><strong>GRC &amp; Audit Readiness:</strong> Gather and validate audit evidence, maintain security compliance checklists, and coordinate with stakeholders to track control requirements and findings.</li>
+                <li><strong>Vulnerability Management:</strong> Support product VAPT retesting, validate remediation, and track unresolved security findings through the ticketing workflow.</li>
             </ul>
+            <div class="tag-container">
+                <span class="tag">SentinelOne</span>
+                <span class="tag">CloudSEK</span>
+                <span class="tag">EDR</span>
+                <span class="tag">Threat Intelligence</span>
+                <span class="tag">Incident Response</span>
+                <span class="tag">GRC</span>
+                <span class="tag">VAPT Retesting</span>
+            </div>
         </div>
 
         <!-- PREVIOUS EXPERIENCE: SITHAFAL -->
@@ -422,7 +514,7 @@
     </section>
 
     <section id="projects" class="reveal">
-        <h2>Selected Projects</h2>
+        <h2>Projects</h2>
         <div class="grid-2">
             <div class="card">
                 <div class="card-body">
@@ -479,21 +571,15 @@
     </section>
 
     <section id="skills" class="reveal">
-        <h2>Skills & Technologies</h2>
+        <h2>Skills</h2>
         <div class="grid-2">
             <div class="card">
-                <h3><i class="fa-solid fa-shield-halved" style="margin-right: 10px;"></i>Security & Systems</h3>
-                <p>Vulnerability Assessment & Penetration Testing (VAPT), Incident Response, Network & Web Application Security, SOC Operations.</p>
-                
-                <h3 style="margin-top: 2rem;"><i class="fa-solid fa-screwdriver-wrench" style="margin-right: 10px;"></i>Tools</h3>
-                <p>Burp Suite, OWASP ZAP, Nmap, Wireshark, Nessus, Splunk, Metasploit, Postman.</p>
+                <h3><i class="fa-solid fa-shield-halved" style="margin-right: 10px;"></i>Work &amp; Security Skills</h3>
+                <p>EDR Operations, SentinelOne Administration, Threat Intelligence, CloudSEK, Incident Investigation, Alert Triage, Incident Escalation, GRC, Audit Evidence Collection, Compliance Checklists, VAPT Retesting, OWASP, Security Design in Organizations.</p>
             </div>
             <div class="card">
-                <h3><i class="fa-solid fa-code" style="margin-right: 10px;"></i>Programming & Databases</h3>
-                <p>Java, MySQL, REST APIs, Basic Web Technologies.</p>
-                
-                <h3 style="margin-top: 2rem;"><i class="fa-solid fa-network-wired" style="margin-right: 10px;"></i>Core CS</h3>
-                <p>Networking Fundamentals, Database Systems, OS Fundamentals, Secure SDLC, IAM.</p>
+                <h3><i class="fa-solid fa-laptop-code" style="margin-right: 10px;"></i>Technical Foundations</h3>
+                <p>System Design, Computer Networking, Java, Database Management Systems (DBMS), MySQL, REST APIs, Web Application Security.</p>
             </div>
         </div>
     </section>
